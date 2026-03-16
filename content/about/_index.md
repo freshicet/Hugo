@@ -43,8 +43,18 @@ I'm a Security Analyst with experience in incident response, security monitoring
 
 # Work Experience
 
+## **Peninsula Behavioral Health**
+**Systems Administrator** — *March 2026 – Present*  
+- Maintain and support the organization’s IT infrastructure, including servers, workstations, and network systems.  
+- Manage user accounts, permissions, and access control across organizational systems.  
+- Monitor system performance and respond to technical issues to ensure reliable operations.  
+- Support endpoint management, system updates, and patching.  
+- Maintain documentation for system configurations and operational procedures.  
+- Troubleshoot hardware, software, and network-related issues for staff.  
+- Support data security practices and ensure systems follow organizational policies.
+
 ## **CivicPlus**
-**Security Analyst I** — *September 2023–Present*  
+**Security Analyst I** — *September 2023–March 2026*  
 - Monitor and audit product-line logs for security events.  
 - Conduct role and permission audits to ensure least-privilege access.  
 - Report on uptime, outages, and cyberattack activity.  
