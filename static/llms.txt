@@ -1,0 +1,7 @@
+# Ben Taylor
+
+> Personal website and portfolio.
+
+## Site information
+
+- [Site information for automated agents](https://benjamintaylor.me/ai-monitor/)
