@@ -56,3 +56,6 @@ footer a{margin-left:16px}
 .scanner{margin:0 0 8px}
 .scanner canvas{display:block;width:100%;height:220px;background:var(--card);border:1px solid var(--line);border-radius:16px;cursor:crosshair;touch-action:pan-y}
 .scanner figcaption{font:.8rem ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted);margin-top:8px}
+.facts .card:hover{transform:none;border-color:var(--line)}
+.facts h2{font-size:1.1rem}
+.cards.facts{grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr))}

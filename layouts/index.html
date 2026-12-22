@@ -4,15 +4,14 @@
     <h1>{{ .Site.Params.intro.main | emojify }}</h1>
     <div class="lead">{{ .Content }}</div>
     <p class="actions">
-      <a class="button" href="{{ "portfolio/" | relURL }}">See my work</a>
+      <a class="button" href="{{ "about/" | relURL }}">Full background</a>
     </p>
   </div>
   {{ with .Site.Params.sidebar.logo }}<img class="avatar" src="{{ . | relURL }}" alt="Ben Taylor" width="220" height="220">{{ end }}
 </section>
-{{ with where .Site.RegularPages "Section" "portfolio" }}
-<section>
-  <h2>Projects</h2>
-  {{ partial "cards.html" . }}
-</section>
-{{ end }}
+<ul class="cards facts">
+  <li class="card"><div><h2>Now</h2><p>Systems Administrator, Peninsula Behavioral Health (since March 2026)</p></div></li>
+  <li class="card"><div><h2>Before</h2><p>Security Analyst and Technical Support Engineer, CivicPlus (2021–2026)</p></div></li>
+  <li class="card"><div><h2>Certifications</h2><p>CompTIA PenTest+ and Security+</p></div></li>
+</ul>
 {{ end }}

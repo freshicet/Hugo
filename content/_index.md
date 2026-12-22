@@ -1,12 +1,8 @@
 ---
 title: HOME
-description: Welcome to this sample project
+description: Ben Taylor, systems administrator with a security background
 ---
 
-Hey,
+I'm Ben Taylor, a **Systems Administrator** at Peninsula Behavioral Health with a background in security.
 
-I'm Ben Taylor.
-
-I have a great passion for computer work, including the analysis of computer systems. I am always looking to continue learning, and am a quick study in new endeavors.
-
-[Get to know me better](/about 'Get to know me better')
+My experience covers incident response, security monitoring, access control auditing and data-handling governance, along with network administration and technical support. I enjoy solving real security problems and helping teams build safer, more resilient systems.
