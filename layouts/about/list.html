@@ -1,0 +1,11 @@
+{{ define "main" }}
+<article class="page">
+  <h1 class="title">{{ partial "title.html" . }}</h1>
+  <figure class="scanner">
+    <canvas aria-hidden="true"></canvas>
+    <figcaption>Point to connect, click or tap to scan. <span aria-live="polite"></span></figcaption>
+  </figure>
+  <div class="prose">{{ .Content }}</div>
+</article>
+{{ with resources.Get "js/scanner.js" | minify | fingerprint }}<script src="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}" defer></script>{{ end }}
+{{ end }}

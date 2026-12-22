@@ -53,3 +53,6 @@ footer.wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;p
 footer a{margin-left:16px}
 @media (max-width:640px){.hero{flex-direction:column-reverse;align-items:flex-start;gap:20px;padding-top:0}.avatar{width:128px;border-radius:22px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
+.scanner{margin:0 0 8px}
+.scanner canvas{display:block;width:100%;height:220px;background:var(--card);border:1px solid var(--line);border-radius:16px;cursor:crosshair;touch-action:pan-y}
+.scanner figcaption{font:.8rem ui-monospace,SFMono-Regular,Menlo,monospace;color:var(--muted);margin-top:8px}
