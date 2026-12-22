@@ -1,0 +1,12 @@
+<ul class="cards">
+  {{ range . }}
+  <li class="card">
+    {{ with .Params.thumbnail }}<img src="{{ printf "portfolio/%s" . | relURL }}" alt="" loading="lazy">{{ end }}
+    <div>
+      <h3><a href="{{ .RelPermalink }}">{{ .Title }}</a></h3>
+      <p>{{ .Description }}</p>
+      {{ with .Params.techs }}<p class="tags">{{ range . }}<span>{{ . }}</span>{{ end }}</p>{{ end }}
+    </div>
+  </li>
+  {{ end }}
+</ul>

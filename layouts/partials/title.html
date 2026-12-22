@@ -1,0 +1,3 @@
+{{- $t := .Title -}}
+{{- if eq $t (upper $t) }}{{ $t = title (lower $t) }}{{ end -}}
+{{- return $t -}}

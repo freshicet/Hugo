@@ -1,13 +1,9 @@
 baseURL = "/"
 languageCode = "en-us"
 title = "Ben Taylor"
-theme = "personal-web"
 copyright="© Ben Taylor"
-googleAnalytics = ""
 enableEmoji=true
 enableRobotsTXT=true
-pygmentsUseClasses=true
-pygmentsCodeFences=true
 
 [params.intro]
   main = "Hi, I'm Ben :wave:"
@@ -19,9 +15,6 @@ pygmentsCodeFences=true
 [taxonomies]
   design = "designs"
   tech = "techs"
-
-[blackfriday]
-  hrefTargetBlank = true
 
 [params]
   breadcrumb = true
@@ -83,7 +76,7 @@ pygmentsCodeFences=true
     disable = true
     respectDoNotTrack = true
     useSessionStorage = false
-  [privacy.twitter]
+  [privacy.x]
     disable = false
     enableDNT = true
     simple = false

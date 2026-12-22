@@ -1,0 +1,10 @@
+{{ define "main" }}
+<article class="page">
+  <h1 class="title">{{ .Title }}</h1>
+  <p class="lead">{{ .Description }}</p>
+  <p class="tags">{{ with .Params.jobDate }}<span>{{ . }}</span>{{ end }}{{ range .Params.techs }}<span>{{ . }}</span>{{ end }}</p>
+  {{ with .Params.thumbnail }}<img class="shot" src="{{ printf "portfolio/%s" . | relURL }}" alt="Screenshot of {{ $.Title }}">{{ end }}
+  <div class="prose">{{ .Content }}</div>
+  {{ with .Params.projectUrl }}<p><a class="button" href="{{ . }}" rel="noopener">Visit project</a></p>{{ end }}
+</article>
+{{ end }}

@@ -1,0 +1,8 @@
+{{ define "main" }}
+<section class="page center">
+  <img src="{{ .Site.Params.notFound.gopher | relURL }}" alt="" width="160">
+  <h1 class="title">{{ .Site.Params.notFound.h1 }}</h1>
+  <p>{{ .Site.Params.notFound.p }}</p>
+  <p><a class="button" href="{{ "/" | relURL }}">Go home</a></p>
+</section>
+{{ end }}

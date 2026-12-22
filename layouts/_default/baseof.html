@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="{{ .Site.LanguageCode }}">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ if .IsHome }}{{ .Site.Title }}{{ else }}{{ partial "title.html" . }} · {{ .Site.Title }}{{ end }}</title>
+  {{ with .Description }}<meta name="description" content="{{ . }}">{{ end }}
+  <meta name="color-scheme" content="light dark">
+  <link rel="canonical" href="{{ .Permalink }}">
+  {{ with .Site.Params.sidebar.logo }}<link rel="icon" href="{{ . | relURL }}">{{ end }}
+  {{ with resources.Get "css/main.css" | minify | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}" integrity="{{ .Data.Integrity }}">{{ end }}
+  {{ template "_internal/opengraph.html" . }}
+  {{ template "_internal/schema.html" . }}
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="top">
+    <div class="wrap">
+      <a class="brand" href="{{ "/" | relURL }}">
+        {{ with .Site.Params.sidebar.logo }}<img src="{{ . | relURL }}" alt="" width="36" height="36">{{ end }}
+        <span>{{ .Site.Title }}</span>
+      </a>
+      <nav aria-label="Main">
+        {{ range .Site.Menus.main }}
+        <a href="{{ .URL | relURL }}"{{ if hasPrefix $.RelPermalink .URL }} aria-current="page"{{ end }}>{{ .Name }}</a>
+        {{ end }}
+      </nav>
+    </div>
+  </header>
+  <main id="main" class="wrap">
+    {{ block "main" . }}{{ end }}
+  </main>
+  <footer class="wrap">
+    <span>{{ .Site.Params.copyright | default .Site.Copyright }}</span>
+    <span>
+      {{ with .Site.Params.social.github }}<a href="{{ . }}" rel="me noopener">GitHub</a>{{ end }}
+      {{ with .Site.Params.social.keybase }}<a href="{{ . }}" rel="me noopener">Keybase</a>{{ end }}
+    </span>
+  </footer>
+</body>
+</html>

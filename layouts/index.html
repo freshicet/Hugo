@@ -1,0 +1,18 @@
+{{ define "main" }}
+<section class="hero">
+  <div>
+    <h1>{{ .Site.Params.intro.main | emojify }}</h1>
+    <div class="lead">{{ .Content }}</div>
+    <p class="actions">
+      <a class="button" href="{{ "portfolio/" | relURL }}">See my work</a>
+    </p>
+  </div>
+  {{ with .Site.Params.sidebar.logo }}<img class="avatar" src="{{ . | relURL }}" alt="Ben Taylor" width="220" height="220">{{ end }}
+</section>
+{{ with where .Site.RegularPages "Section" "portfolio" }}
+<section>
+  <h2>Projects</h2>
+  {{ partial "cards.html" . }}
+</section>
+{{ end }}
+{{ end }}

@@ -1,0 +1,5 @@
+{{ define "main" }}
+<h1 class="title">{{ partial "title.html" . }}</h1>
+<div class="prose">{{ .Content }}</div>
+{{ partial "cards.html" .Pages }}
+{{ end }}
