@@ -5,7 +5,7 @@ description: Hey, I'm Ben Taylor
 
 # Short Bio
 
-I'm a Security Analyst with experience in incident response, security monitoring, access control auditing, and data-handling governance. I enjoy solving real security problems, implementing practical controls, and helping teams build safer, more resilient systems. My background spans security operations, network administration, and technical support, giving me a well-rounded understanding of how security fits into every layer of technology.
+I’ve worked across IT and cybersecurity, with experience in incident response, security monitoring, access control auditing, and data-handling governance. I enjoy solving real security problems, implementing practical controls, and helping teams build safer, more resilient systems. My background spans security operations, network administration, and technical support, giving me a well-rounded understanding of how security fits into every layer of technology.
 
 # Skills
 
