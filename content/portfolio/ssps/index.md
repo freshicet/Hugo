@@ -1,6 +1,6 @@
 ---
 title: Street Side Powersports
-description: A wordpress site that sales Street Side Powersports!
+description: A wordpress site that sells Street Side Powersports!
 date: '2019-05-02T19:47:09+02:00'
 jobDate: 2019
 work: [design, architecture]
